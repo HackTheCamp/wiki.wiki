@@ -1,6 +1,17 @@
-# Meet the Hackers program
+Participation is free (with registration) and the participants will have access to power supply for laptops and other devices, a wireless printer and WiFi. Please have in mind that all presentations and talks will be held in English.
 
-## Friday 21 October
+## When
+
+October 21-22 2016
+
+## Where
+
+Diplareios School, Plateia Theatrou 3, 10552, Athens ((view on Google Maps))[https://goo.gl/maps/F3MA43bsNMw]
+
+
+## Meet the Hackers program
+
+### Friday 21 October
 
 **17.30-18.00**
 Registration
@@ -42,7 +53,7 @@ Ideas, Initial Pitch and Team Formation
 Close down
 
 
-## Saturday 22 October
+### Saturday 22 October
 
 
 **10.00-10.30**
