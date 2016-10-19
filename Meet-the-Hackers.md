@@ -6,7 +6,7 @@ October 21-22 2016
 
 ## Where
 
-Diplareios School, Plateia Theatrou 3, 10552, Athens ((view on Google Maps))[https://goo.gl/maps/F3MA43bsNMw]
+Diplareios School, Plateia Theatrou 3, 10552, Athens [(view on Google Maps)](https://goo.gl/maps/F3MA43bsNMw)
 
 
 ## Meet the Hackers program
