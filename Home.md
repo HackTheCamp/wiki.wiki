@@ -19,4 +19,4 @@ Two international organizations with long experience in humanitarian-related hac
 
 * * *
 
-[[media/Creative.jpg]]   [[media/Internation_alert.png]]   [[media/Microsoft.png]]   [[media/SOLOMON.png]] [[media/eellak_english.png]]   [[media/Campfire.png]]   [[media/intel.png]]   [[media/intel_Hackathon.com.png]] 
+[[media/logos.jpg]]
