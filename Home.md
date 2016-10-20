@@ -1,13 +1,12 @@
 # #HackTheCamp
 
-[[media/HackTheCamp_timeline_stage_03.png]]
-
 ## Hackathon on Refugee and Integration Challenges
 
 How can we improve living conditions for refugees? How can they access reliable information on their legal status? What kind of opportunities are available or can be created for refugees? How can we tap on the many skills that moving populations bring with them? How can populations in transit and local populations come closer and develop an intercultural dialogue? 
 
 These are some of the challenges that Hack the Camp (#HackTheCamp) will attempt to address. [Impact Hub Athens](http://athens.impacthub.net/en/), the [Onassis Cultural Center](http://www.sgt.gr) and the [U.S. Embassy in Athens](https://athens.usembassy.gov/) are joining forces for Hack the Camp, a two-part hackathon on refugee and integration challenges.
 
+[[media/HackTheCamp_timeline_stage_03.png]]
 
 ## Supporters
 
