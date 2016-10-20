@@ -32,8 +32,8 @@ Panel Discussion “Framing the Challenges and Solutions”
 
 - *Eman Al Bohtori*, Economist
 - *Nadina Christopoulou*, Co-Founder, Melissa – Network of Migrant Women
-- *Nectarios Koziris*, Dean, School of Electrical and Computer Engineering, National Technical University of Athens (representative of Open Technologies Alliance - GFOSS)
-- *Myrto Lavda*, Head of Education, Onassis Cultural Center
+- *Nectarios Koziris*, Dean, School of Electrical and Computer Engineering, National Technical University of Athens
+- *Thanassis Deligiannis*, Educational Programs, Open Technologies Alliance - GFOSS
 - *Timos Platsas*, Head of Public Relations & CSR; Greece, Cyprus & Malta, Microsoft
 
 Moderator: *Prodromos Tsiavos*, Digital Developer, Onassis Cultural Center
