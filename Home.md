@@ -16,10 +16,7 @@ Two international organizations with long experience in humanitarian-related hac
 
 [GFOSS – Open Technologies Alliance](https://gfoss.ellak.gr/) within the context of the ongoing collaboration with the Onassis Cultural Center in Athens, actively supports Hack the Camp with demonstrations of open hardware and software while partners of the Open Technologies Alliance will participate in both stages of Hack the Camp and support the participating teams in using collaborative design and programming tools, as well as enable them to share their creations on open collaborative platforms. 
 
-### Organized by
 
-[[media/ImpactHub_Athens.png]] [[media/OCC.png]] [[media/US_Embassy_Athens.jpg]]
+* * *
 
-### Supporters
-
-[[media/Creative.jpg]] [[media/Internation_alert.png]] [[media/Microsoft.png]]  [[media/SOLOMON.png]] [[media/eellak_english.png]] [[media/Campfire.png]] [[media/intel.png]]  [[media/intel_Hackathon.com.png]]
+[[media/Creative.jpg]]   [[media/Internation_alert.png]]   [[media/Microsoft.png]]   [[media/SOLOMON.png]] [[media/eellak_english.png]]   [[media/Campfire.png]]   [[media/intel.png]]   [[media/intel_Hackathon.com.png]] 
