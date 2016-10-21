@@ -1,5 +1,7 @@
 # #HackTheCamp
 
+Make sure to check the [event page on Facebook](https://www.facebook.com/events/1473976499283402/) and [#HackTheCamp](https://twitter.com/search?q=%23hackthecamp) on Twitter for the latest news and updates!
+
 ## Hackathon on Refugee and Integration Challenges
 
 How can we improve living conditions for refugees? How can they access reliable information on their legal status? What kind of opportunities are available or can be created for refugees? How can we tap on the many skills that moving populations bring with them? How can populations in transit and local populations come closer and develop an intercultural dialogue? 
