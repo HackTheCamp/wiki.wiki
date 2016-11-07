@@ -1,6 +1,6 @@
 # #HackTheCamp
 
-Make sure to check the [event page on Facebook](https://www.facebook.com/events/1473976499283402/) and [#HackTheCamp](https://twitter.com/search?q=%23hackthecamp) on Twitter for the latest news and updates!
+Make sure to check the [Facebook Group](https://www.facebook.com/groups/hackthecamp) and [#HackTheCamp](https://twitter.com/search?q=%23hackthecamp) on Twitter for the latest news and updates!
 
 ## Hackathon on Refugee and Integration Challenges
 
