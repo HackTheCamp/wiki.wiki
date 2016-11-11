@@ -31,7 +31,7 @@ Some relevant ideas from previous #peacehack hackathons.
 -[OpenLMIS](http://openlmis.org/)
 
 
-## Other Catalogs
+## Catalogs
 
 [Impact Tracker Technology](http://impacttrackertech.kopernik.info/) / A catalogue of affordable, simple tools to help you collect data, communicate with clients, and measure impact.
 
