@@ -11,7 +11,7 @@ Some relevant ideas from previous #peacehack hackathons.
 
 - [Serval Project](http://www.servalproject.org/) [(code)](https://gitlab.com/groups/safegees) / Secure geolocation and information
 - [Safegees](http://www.safegees.org/) [(code)](https://github.com/p2p-wiki/wiki) / Mesh communications
-- watchdog-lb [(code_](https://github.com/watchdog-lb) / Civic issues mapping
+- watchdog-lb [(code)](https://github.com/watchdog-lb) / Civic issues mapping
 
 ## Design Resources
 
