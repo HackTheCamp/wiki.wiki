@@ -1,4 +1,6 @@
-## Some archives to get you started
+An incomplete list of tech projects and services for refugees from past hackathons and initiatives:
+
+## to get you started
 
 - [peacetech.wiki](http://peacetech.wiki)
 - [TheToolbox.org](http://www.thetoolbox.org/tools?keyword=refugees&platform=+&order=Featured)
@@ -34,9 +36,6 @@ Some relevant ideas from previous #peacehack hackathons.
 ## Catalogs
 
 [Impact Tracker Technology](http://impacttrackertech.kopernik.info/) / A catalogue of affordable, simple tools to help you collect data, communicate with clients, and measure impact.
-
-
-An incomplete list of services for refugees from past hackathons and initiatives:
 
 ## Berlin #refugeehackathon
 
