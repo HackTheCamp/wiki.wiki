@@ -1,5 +1,31 @@
 # #HackTheCamp
 
+Make sure to check the [Facebook Group](https://www.facebook.com/groups/hackthecamp) and [#HackTheCamp](https://twitter.com/search?q=%23hackthecamp) on Twitter for the latest news and updates!
+
+## Final Project Submission / DEADLINE: November 16th
+
+Just in time before the deadline, we’re hosting two thematic “clinics” where you will be able to discuss with experts and get feedback on the development of your concept:
+
+- “Hack the Camp business clinic”, November 9th @ 19:00 - 21:00 at Impact Hub Athens. More details and reservations at http://athens.impacthub.net/event/hack-the-camp-business-clinic/ 
+- “Hack the Camp tech clinic”, November 12th @ 17:00-22:00 at the Onassis Cultural Centre. Reservations and more details at digital@sgt.gr
+
+Due to time and space constrains, we unfortunately won't be able to accommodate all teams at the final Hack the Camp, therefore the information requested below is critical to your participation in the final event. Your team's complementary skills are also very important. The finalists will be announced on November 22nd.
+
+Hack the Camp final project submission form: https://goo.gl/forms/U0EFxERJ34D27PYp1
+
+These are the questions that we would like for you to answer and use as pointers to guide the development of your concept:
+
+1. What is the exact refugee or migrant challenge your solution will solve?
+2. What is your technology / media / arts / entrepreneurial based solution to the above challenge?
+3. Which segment of the population could benefit from your solution?
+4. What other organizations already address the same challenges and how is your solution different?
+5. What is the Minimum Viable Product that you will need to prototype in the hack?
+6. Will you be using technologies, for example open source or commercially available projects, datasets, libraries, APIs etc.?
+7. Who are your team members and what are their roles? Do you have software developers, a user experience/interface designer and a business-minded person?
+8. How are you going to test your solution?
+9. What do you expect to accomplish between now and the next hack event in December? Have you divided up and assigned tasks, and established communication mechanisms with each other?
+
+
 ## Hackathon on Refugee and Integration Challenges
 
 How can we improve living conditions for refugees? How can they access reliable information on their legal status? What kind of opportunities are available or can be created for refugees? How can we tap on the many skills that moving populations bring with them? How can populations in transit and local populations come closer and develop an intercultural dialogue? 
