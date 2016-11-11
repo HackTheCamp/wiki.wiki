@@ -36,7 +36,7 @@ Panel Discussion “Framing the Challenges and Solutions”
 - *Thanassis Deligiannis*, Educational Programs, Open Technologies Alliance - GFOSS
 - *Timos Platsas*, Head of Public Relations & CSR; Greece, Cyprus & Malta, Microsoft
 
-Moderator: *Prodromos Tsiavos*, Head of Digital Development, Onassis Cultural Center
+Moderator: *Prodromos Tsiavos*, Digital Developer, Onassis Cultural Center
 
 **19.45-20.00**
 Shout-Out to Mentors & Networking
