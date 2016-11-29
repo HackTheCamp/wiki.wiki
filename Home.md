@@ -2,6 +2,67 @@
 
 Make sure to check the [Facebook Group](https://www.facebook.com/groups/hackthecamp) and [#HackTheCamp](https://twitter.com/search?q=%23hackthecamp) on Twitter for the latest news and updates!
 
+## #HackTheCamp 2-4 December
+
+The finalists to participate in the main hackathon are as follows: Autonomous Water Supply, Book On The Way, Co-Producing The Camp, Hopestarter, INTERART, Match & Teach Me For Integration, NativeNet, Radio Transit, RefWay Αpplication, Refergon.
+
+	Friday 2nd December
+
+	18:00 - 18:30	Registration
+	18:30			Welcome from the #HackTheCamp team
+	18:45			Group introductions:
+					Teams briefly 	(2min max) introduce their idea to the room.
+	19:45			Brief introduction of mentors available
+	20:00 - 22:00	Code/Hack Sprint & mentoring
+	22:00			Close
+
+
+	Saturday 3rd December
+
+	10:00			Welcome, breakfast 
+	10:30			Azure presentation
+					GitHub presentation
+	10:45 - 12:30	Code sprint & mentoring
+	12:30			Mini shout-out
+					Teams optionally update room on ideas and progress
+	13:00			Lunch break
+	13:45 - 14:00	Re-energise activity
+	14:00 - 14:15	Product cycle presentation
+	14:00 - 16:00	Code/Hack Sprint
+	16:00			Close
+
+
+
+	GitHub		https://github.com/HackTheCamp/wiki/wiki
+	Facebook	https://www.facebook.com/groups/hackthecamp
+	 
+	Sunday 4th December
+
+	10:00			Welcome, breakfast
+	10:00 - 10:30	Stand ups
+					2 minute update from each group, plus requests for any further help.
+	10:30 - 10:45	Presentation skills feedback
+	10:30 - 12:30	Code/Hack Sprint
+	12:30 - 13:00	Lunch
+	13:00 - 13:30	Re-energise activity
+	13:30 – 17:00	Final Sprint and pitch preparation
+	17:00			Pitches – 3 minutes max for each team,
+					max 3 questions per team from judging panel.
+
+		Judging panel:
+
+		Asef Farjam, Cultural Mediator, Doctors of the World
+		Nadina Christopoulou, Co-Founder, Melissa Network of Migrant Women
+		Dimitris Kokkinakis, Co-Founder, Impact Hub Athens
+		Timos Platsas, Public Relations, Microsoft
+		Panagiotis Tsanakas, Professor of Computing Engineering NTUA, Director GRNet
+		Effie Tsiotsiou, General Director, Onassis Foundation
+
+	18:00 – 18:30	Judges deliberation 
+	18:30 – 19:00	Results and prize-giving
+	19:00 –––––	Closing party
+
+
 ## Final Project Submission / DEADLINE: November 16th
 
 Just in time before the deadline, we’re hosting two thematic “clinics” where you will be able to discuss with experts and get feedback on the development of your concept:
