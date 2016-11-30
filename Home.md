@@ -6,6 +6,18 @@ Make sure to check the [Facebook Group](https://www.facebook.com/groups/hackthec
 
 The finalists to participate in the main hackathon are as follows: Autonomous Water Supply, Book On The Way, Co-Producing The Camp, Hopestarter, INTERART, Match & Teach Me For Integration, NativeNet, Radio Transit, RefWay Αpplication, Refergon.
 
+### Judging panel
+
+- [Asef Farjam](https://github.com/HackTheCamp/wiki/wiki/Judging-panel#asef-farjam), Cultural Mediator, Doctors of the World
+- [Nadina Christopoulou](https://github.com/HackTheCamp/wiki/wiki/Judging-panel#nadina-christopoulou), Co-Founder, Melissa Network of Migrant Women
+- [Dimitris Kokkinakis](https://github.com/HackTheCamp/wiki/wiki/Judging-panel#dimitris-kokkinakis), Co-Founder, Impact Hub Athens
+- [Timos Platsas](https://github.com/HackTheCamp/wiki/wiki/Judging-panel#timos-platsas), Public Relations, Microsoft
+- [Ambassador Geoffrey R. Pyatt](https://github.com/HackTheCamp/wiki/wiki/Judging-panel#ambassador-geoffrey-r-pyatt), U.S. Embassy Athens
+- [Panagiotis Tsanakas](https://github.com/HackTheCamp/wiki/wiki/Judging-panel#panagiotis-tsanakas), Professor of Computing Engineering NTUA, Director GRNet
+- [Effie Tsiotsiou](https://github.com/HackTheCamp/wiki/wiki/Judging-panel#effie-tsiotsiou), General Director, Onassis Foundation
+
+### Agenda
+
 	Friday 2nd December
 
 	18:00 - 18:30	Registration
@@ -48,16 +60,6 @@ The finalists to participate in the main hackathon are as follows: Autonomous Wa
 	13:30 – 17:00	Final Sprint and pitch preparation
 	17:00			Pitches – 3 minutes max for each team,
 					max 3 questions per team from judging panel.
-
-		Judging panel:
-
-		Asef Farjam, Cultural Mediator, Doctors of the World
-		Nadina Christopoulou, Co-Founder, Melissa Network of Migrant Women
-		Dimitris Kokkinakis, Co-Founder, Impact Hub Athens
-		Timos Platsas, Public Relations, Microsoft
-		Panagiotis Tsanakas, Professor of Computing Engineering NTUA, Director GRNet
-		Effie Tsiotsiou, General Director, Onassis Foundation
-
 	18:00 – 18:30	Judges deliberation 
 	18:30 – 19:00	Results and prize-giving
 	19:00 –––––	Closing party
