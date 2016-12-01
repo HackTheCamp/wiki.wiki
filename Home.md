@@ -40,8 +40,8 @@ The finalists to participate in the main hackathon are as follows: Autonomous Wa
 	13:00			Lunch break
 	13:45 - 14:00	Re-energise activity
 	14:00 - 14:15	Product cycle presentation
-	14:00 - 16:00	Code/Hack Sprint
-	16:00			Close
+	14:00 - 18:00	Code/Hack Sprint
+	18:00			Close
 
 
 
