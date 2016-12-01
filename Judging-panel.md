@@ -18,7 +18,7 @@ A young social entrepreneur and community-builder. He is the Co-founder of Impac
 ## Timos Platsas
 **Public Relations, Microsoft**
 
-Timos Platsas is the Public Relations and Corporate Responsibility manager at Microsoft Hellas. He joined the company in 2009 as a Product Marketing Manager for Xbox and then worked as the lead of Marketing and Public Relations for the Xbox & PC Hardware product lines. His previous experience in the field of marketing and communication inludes promotional campaigns for both multinational corporations and public-sector institutions. He holds an MBA by Alba Graduate Business School.
+Timos Platsas is Head of Communications and Corporate Social Responsibility for Microsoft Hellas, Cyprus & Malta. He joined the company in 2010 as Xbox Marketing Manager and then worked as Lead of Marketing and Public Relations for the Xbox & PC Hardware product lines. During his previous experience in the fields of Marketing and Communication, he was responsible for a significant number of promotional campaigns for multinational corporations and public sector institutions. He holds an MBA from Alba Graduate Business School.
 
 ## Ambassador Geoffrey R. Pyatt
 **U.S. Embassy Athens**
