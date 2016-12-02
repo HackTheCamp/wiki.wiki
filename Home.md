@@ -37,6 +37,7 @@ The [[finalists|Hack-the-Camp-finalists]] to participate in the main hackathon a
 	10:45 - 12:30	Code sprint & mentoring
 	12:30			Mini shout-out
 					Teams optionally update room on ideas and progress
+	11:00 – 17:00	Refugee focus groups (in parallel)
 	13:00			Lunch break
 	13:45 - 14:00	Re-energise activity
 	14:00 - 14:15	Product cycle presentation
