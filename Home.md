@@ -4,7 +4,7 @@ Make sure to check the [Facebook Group](https://www.facebook.com/groups/hackthec
 
 ## #HackTheCamp 2-4 December
 
-The finalists to participate in the main hackathon are as follows: Autonomous Water Supply, Book On The Way, Co-Producing The Camp, Hopestarter, INTERART, Match & Teach Me For Integration, NativeNet, Radio Transit, RefWay Αpplication, Refergon.
+The [[finalists|Hack-the-Camp-finalists]] to participate in the main hackathon are as follows: Autonomous Water Supply, Book On The Way, Co-Producing The Camp, Hopestarter, INTERART, Match & Teach Me For Integration, NativeNet, Radio Transit, RefWay Αpplication, Refergon.
 
 ### Judging panel
 
