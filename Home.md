@@ -1,7 +1,7 @@
 
 ## What do you think about the hackathon?
 
-:memo: Please fill in the [Hack the Camp Feedback Survey](https://docs.google.com/forms/d/e/1FAIpQLSeVfQuc6sohqCC2xVbjzRUzqh_drM_VcYnZFORmW9RmAfg2lg/viewform)!
+:memo: Please fill in the [Hack the Camp Feedback Survey](https://docs.google.com/forms/d/e/1FAIpQLSeVfQuc6sohqCC2xVbjzRUzqh_drM_VcYnZFORmW9RmAfg2lg/viewform)
 
 ## #HackTheCamp
 
