@@ -1,16 +1,15 @@
-
-## What do you think about the hackathon?
-
-:memo: Please fill in the [Hack the Camp Feedback Survey](https://docs.google.com/forms/d/e/1FAIpQLSeVfQuc6sohqCC2xVbjzRUzqh_drM_VcYnZFORmW9RmAfg2lg/viewform)
-
 ## #HackTheCamp
 
-Make sure to check the [Facebook Group](https://www.facebook.com/groups/hackthecamp) and [#HackTheCamp](https://twitter.com/search?q=%23hackthecamp) on Twitter for the latest news and updates!
+Congratulations to the winning teams of the hackathon: [NativeNet](https://github.com/HackTheCamp/wiki/wiki/Hack-the-Camp-finalists#nativenet), [Refergon](https://github.com/HackTheCamp/wiki/wiki/Hack-the-Camp-finalists#refergon) and [Autonomous Water supply](https://github.com/HackTheCamp/wiki/wiki/Hack-the-Camp-finalists#autonomous-water-supply)!
 
-## #HackTheCamp 2-4 December
+The [[finalists|Hack-the-Camp-finalists]] that participated in the main hackathon were as follows: Autonomous Water Supply, Book On The Way, Co-Producing The Camp, Hopestarter, INTERART, Match & Teach Me For Integration, NativeNet, Radio Transit, RefWay Αpplication, Refergon.
 
-The [[finalists|Hack-the-Camp-finalists]] to participate in the main hackathon are as follows: Autonomous Water Supply, Book On The Way, Co-Producing The Camp, Hopestarter, INTERART, Match & Teach Me For Integration, NativeNet, Radio Transit, RefWay Αpplication, Refergon.
+## Latest updates
 
+**2016-12-06** - [[Free localization services|Free-localization-services]] for participants courtesy of Transifex.  
+**2016-12-04** - The final phase of Hack the Camp is over!
+
+Make sure to also check the [Facebook Group](https://www.facebook.com/groups/hackthecamp) and [#HackTheCamp](https://twitter.com/search?q=%23hackthecamp) on Twitter for the latest news and updates!
 ### Judging panel
 
 - [Asef Farjam](https://github.com/HackTheCamp/wiki/wiki/Judging-panel#asef-farjam), Cultural Mediator, Doctors of the World
