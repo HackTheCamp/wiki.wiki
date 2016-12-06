@@ -46,7 +46,7 @@ We give refugees a mobile app that is a mobile wallet that can receive money in 
 
 
 
-## ΕντερART
+## ΕτερART
 
 Our idea is to use performing &amp; fine arts, in order to establish non-verbal communication between individuals and groups with different cultural background. We intend to focus on the 1000 UnAccompanied Minors (UAMs) hosted at Shelters around Greece, but the benefits could be gradually expanded to other vulnerable groups.
 
